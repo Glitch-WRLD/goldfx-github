@@ -309,6 +309,7 @@
   "GBPUSD:2026-11-27T17:00:00+00:00",
   "GBPUSD:2026-11-30T01:00:00+00:00",
   "GBPUSD:2026-11-30T05:00:00+00:00",
+  "GBPUSD:2026-11-30T16:00:00+00:00",
   "NASDAQ-100:2026-09-30T07:45:00+00:00",
   "NASDAQ-100:2026-09-30T09:15:00+00:00",
   "NASDAQ-100:2026-09-30T23:15:00+00:00",
@@ -569,6 +570,8 @@
   "NASDAQ-100:2026-11-30T05:30:00+00:00",
   "NASDAQ-100:2026-11-30T10:45:00+00:00",
   "NASDAQ-100:2026-11-30T12:45:00+00:00",
+  "NASDAQ-100:2026-11-30T17:30:00+00:00",
+  "NASDAQ-100:2026-11-30T18:15:00+00:00",
   "NZDUSD:2026-09-22T01:00:00+00:00",
   "NZDUSD:2026-09-23T01:00:00+00:00",
   "NZDUSD:2026-09-23T02:00:00+00:00",
@@ -947,6 +950,8 @@
   "USDCHF:2026-11-25T12:00:00+00:00",
   "USDCHF:2026-11-27T05:00:00+00:00",
   "USDCHF:2026-11-30T01:00:00+00:00",
+  "USDCHF:2026-11-30T15:00:00+00:00",
+  "USDCHF:2026-11-30T16:00:00+00:00",
   "USDJPY:2026-10-02T16:00:00+00:00",
   "USDJPY:2026-10-05T08:25:00+00:00",
   "USDJPY:2026-10-05T08:30:00+00:00",
@@ -1258,9 +1263,124 @@
   "XAUUSD:2026-11-27T09:00:00+00:00",
   "XAUUSD:2026-11-27T17:30:00+00:00",
   "XAUUSD:2026-11-30T00:30:00+00:00",
-  "XAUUSD:2026-11-30T07:00:00+00:00"
+  "XAUUSD:2026-11-30T07:00:00+00:00",
+  "XAUUSD:2026-11-30T17:30:00+00:00",
+  "XAUUSD:2026-12-01T01:00:00+00:00",
+  "XAUUSD:2026-12-01T01:30:00+00:00"
  ],
  "history": [
+  {
+   "dir": "LONG",
+   "entry": 27118.4,
+   "profile": "balanced",
+   "ref": 1231,
+   "rr": 0.71,
+   "sl": 27045.499459212508,
+   "strategy_badge": "\u26a1 Momentum FVG Retest",
+   "strategy_type": "fvg_retest",
+   "symbol": "NASDAQ-100",
+   "tf": "M15",
+   "tp": 27170.0,
+   "ts": "2026-11-30T18:15:00+00:00"
+  },
+  {
+   "dir": "LONG",
+   "entry": 27065.0,
+   "profile": "balanced",
+   "ref": 1230,
+   "rr": 0.77,
+   "sl": 27007.559713736515,
+   "strategy_badge": "\u26a1 Momentum FVG Retest",
+   "strategy_type": "fvg_retest",
+   "symbol": "NASDAQ-100",
+   "tf": "M15",
+   "tp": 27109.0,
+   "ts": "2026-11-30T17:30:00+00:00"
+  },
+  {
+   "dir": "LONG",
+   "entry": 0.84246,
+   "profile": "balanced",
+   "ref": 1229,
+   "rr": 0.7,
+   "sl": 0.8401548140351838,
+   "strategy_badge": "\u26a1 Momentum FVG Retest",
+   "strategy_type": "fvg_retest",
+   "symbol": "USDCHF",
+   "tf": "H1",
+   "tp": 0.8440736301753713,
+   "ts": "2026-11-30T16:00:00+00:00"
+  },
+  {
+   "dir": "LONG",
+   "entry": 0.84232,
+   "profile": "balanced",
+   "ref": 1228,
+   "rr": 0.7,
+   "sl": 0.8392384535763517,
+   "strategy_badge": "\u26a1 Momentum FVG Retest",
+   "strategy_type": "fvg_retest",
+   "symbol": "USDCHF",
+   "tf": "H1",
+   "tp": 0.8444770824965537,
+   "ts": "2026-11-30T15:00:00+00:00"
+  },
+  {
+   "dir": "SHORT",
+   "entry": 1.30234,
+   "profile": "balanced",
+   "ref": 1227,
+   "rr": 0.7,
+   "sl": 1.3039045272737542,
+   "strategy_badge": "\u26a1 Momentum FVG Retest",
+   "strategy_type": "fvg_retest",
+   "symbol": "GBPUSD",
+   "tf": "H1",
+   "tp": 1.3012448309083722,
+   "ts": "2026-11-30T16:00:00+00:00"
+  },
+  {
+   "dir": "SHORT",
+   "entry": 3590.845,
+   "profile": "balanced",
+   "ref": 1226,
+   "rr": 1.4,
+   "sl": 3631.6056799199973,
+   "strategy_badge": "\u26a1 Momentum FVG Retest",
+   "strategy_type": "fvg_retest",
+   "symbol": "XAUUSD",
+   "tf": "M30",
+   "tp": 3533.7800481120034,
+   "ts": "2026-12-01T01:30:00+00:00"
+  },
+  {
+   "dir": "SHORT",
+   "entry": 3592.87,
+   "profile": "balanced",
+   "ref": 1225,
+   "rr": 1.4,
+   "sl": 3622.6461168369206,
+   "strategy_badge": "\u26a1 Momentum FVG Retest",
+   "strategy_type": "fvg_retest",
+   "symbol": "XAUUSD",
+   "tf": "M30",
+   "tp": 3551.183436428311,
+   "ts": "2026-12-01T01:00:00+00:00"
+  },
+  {
+   "dir": "LONG",
+   "entry": 3642.675,
+   "profile": "balanced",
+   "ref": 1224,
+   "rr": 1.4,
+   "sl": 3623.966859889348,
+   "strategy_badge": "\u26a1 Momentum FVG Retest",
+   "strategy_type": "fvg_retest",
+   "symbol": "XAUUSD",
+   "tf": "M30",
+   "tp": 3668.866396154913,
+   "ts": "2026-11-30T17:30:00+00:00"
+  },
   {
    "dir": "LONG",
    "entry": 26981.3,
@@ -15148,118 +15268,6 @@
    "tf": "M30",
    "tp": 4130.004931661377,
    "ts": "2026-10-07T02:30:00+00:00"
-  },
-  {
-   "dir": "LONG",
-   "entry": 0.83275,
-   "profile": "balanced",
-   "ref": 231,
-   "rr": 1.81,
-   "sl": 0.8318782429447629,
-   "strategy_badge": "\u26a1 Momentum FVG Retest",
-   "strategy_type": "fvg_retest",
-   "symbol": "USDCHF",
-   "tf": "H1",
-   "tp": 0.8343304598773319,
-   "ts": "2026-10-07T01:00:00+00:00"
-  },
-  {
-   "dir": "LONG",
-   "entry": 158.452,
-   "profile": "balanced",
-   "ref": 230,
-   "rr": 1.17,
-   "sl": 158.11667855682668,
-   "strategy_badge": "\u26a1 Momentum FVG Retest",
-   "strategy_type": "fvg_retest",
-   "symbol": "USDJPY",
-   "tf": "H1",
-   "tp": 158.8446500204426,
-   "ts": "2026-10-07T00:00:00+00:00"
-  },
-  {
-   "dir": "LONG",
-   "entry": 1.42145,
-   "profile": "balanced",
-   "ref": 229,
-   "rr": 1.46,
-   "sl": 1.4206109407077854,
-   "strategy_badge": "\u26a1 Momentum FVG Retest",
-   "strategy_type": "fvg_retest",
-   "symbol": "USDCAD",
-   "tf": "H1",
-   "tp": 1.4226726830091005,
-   "ts": "2026-10-07T00:00:00+00:00"
-  },
-  {
-   "dir": "LONG",
-   "entry": 51529.6,
-   "profile": "balanced",
-   "ref": 228,
-   "rr": 2.0,
-   "sl": 51502.885,
-   "strategy_badge": "\ud83c\udfaf ISDE Session Delivery",
-   "strategy_type": "isde_session",
-   "symbol": "DJ30",
-   "tf": "M5",
-   "tp": 51583.02999999999,
-   "ts": "2026-10-06T14:40:00+00:00"
-  },
-  {
-   "dir": "LONG",
-   "entry": 1.12516,
-   "profile": "balanced",
-   "ref": 227,
-   "rr": 2.0,
-   "sl": 1.12459,
-   "strategy_badge": "\ud83c\udfaf ISDE Session Delivery",
-   "strategy_type": "isde_session",
-   "symbol": "EURUSD",
-   "tf": "M5",
-   "tp": 1.1262999999999999,
-   "ts": "2026-10-06T14:50:00+00:00"
-  },
-  {
-   "dir": "LONG",
-   "entry": 1.32714,
-   "profile": "balanced",
-   "ref": 226,
-   "rr": 2.0,
-   "sl": 1.3265699999999998,
-   "strategy_badge": "\ud83c\udfaf ISDE Session Delivery",
-   "strategy_type": "isde_session",
-   "symbol": "GBPUSD",
-   "tf": "M5",
-   "tp": 1.3282800000000003,
-   "ts": "2026-10-06T14:50:00+00:00"
-  },
-  {
-   "dir": "LONG",
-   "entry": 1.32699,
-   "profile": "balanced",
-   "ref": 225,
-   "rr": 2.0,
-   "sl": 1.32653,
-   "strategy_badge": "\ud83c\udfaf ISDE Session Delivery",
-   "strategy_type": "isde_session",
-   "symbol": "GBPUSD",
-   "tf": "M5",
-   "tp": 1.3279099999999997,
-   "ts": "2026-10-06T14:05:00+00:00"
-  },
-  {
-   "dir": "LONG",
-   "entry": 4160.535,
-   "profile": "balanced",
-   "ref": 224,
-   "rr": 1.61,
-   "sl": 4152.530452797437,
-   "strategy_badge": "\u26a1 Momentum FVG Retest",
-   "strategy_type": "fvg_retest",
-   "symbol": "XAUUSD",
-   "tf": "M30",
-   "tp": 4173.4396830417945,
-   "ts": "2026-10-06T11:00:00+00:00"
   }
  ],
  "offset": 821843586,
@@ -16517,6 +16525,13 @@
    "ts": "2026-11-27T16:00:00+00:00",
    "when": "2026-11-30 02:00:00+00:00"
   },
+  "DJ30:2026-11-30T01:00:00+00:00": {
+   "hit": "sl",
+   "price": 50768.09632061646,
+   "status": "pending",
+   "ts": "2026-11-30T01:00:00+00:00",
+   "when": "2026-11-30 15:00:00+00:00"
+  },
   "EURUSD:2026-09-14T02:00:00+00:00": {
    "hit": "tp",
    "price": 1.15692,
@@ -17419,6 +17434,13 @@
    "status": "posted",
    "ts": "2026-11-30T05:00:00+00:00",
    "when": "2026-11-30 07:00:00+00:00"
+  },
+  "GBPUSD:2026-11-30T16:00:00+00:00": {
+   "hit": "sl",
+   "price": 1.3039045272737542,
+   "status": "posted",
+   "ts": "2026-11-30T16:00:00+00:00",
+   "when": "2026-11-30 18:00:00+00:00"
   },
   "NASDAQ-100:2026-09-30T07:45:00+00:00": {
    "hit": "sl",
@@ -19232,6 +19254,27 @@
    "status": "posted",
    "ts": "2026-11-30T10:45:00+00:00",
    "when": "2026-11-30 11:45:00+00:00"
+  },
+  "NASDAQ-100:2026-11-30T12:45:00+00:00": {
+   "hit": "sl",
+   "price": 26907.96462813067,
+   "status": "posted",
+   "ts": "2026-11-30T12:45:00+00:00",
+   "when": "2026-11-30 13:15:00+00:00"
+  },
+  "NASDAQ-100:2026-11-30T17:30:00+00:00": {
+   "hit": "tp",
+   "price": 27109.0,
+   "status": "posted",
+   "ts": "2026-11-30T17:30:00+00:00",
+   "when": "2026-11-30 17:45:00+00:00"
+  },
+  "NASDAQ-100:2026-11-30T18:15:00+00:00": {
+   "hit": "sl",
+   "price": 27045.499459212508,
+   "status": "posted",
+   "ts": "2026-11-30T18:15:00+00:00",
+   "when": "2026-11-30 18:45:00+00:00"
   },
   "NZDUSD:2026-09-22T01:00:00+00:00": {
    "hit": "sl",
@@ -21465,6 +21508,13 @@
    "status": "posted",
    "ts": "2026-11-27T07:00:00+00:00",
    "when": "2026-11-27 08:00:00+00:00"
+  },
+  "USDCAD:2026-11-30T11:00:00+00:00": {
+   "hit": "sl",
+   "price": 1.4269099649182795,
+   "status": "posted",
+   "ts": "2026-11-30T11:00:00+00:00",
+   "when": "2026-11-30 13:00:00+00:00"
   },
   "USDCHF:2026-09-28T04:00:00+00:00": {
    "hit": "tp",
@@ -24055,9 +24105,30 @@
    "status": "posted",
    "ts": "2026-11-30T07:00:00+00:00",
    "when": "2026-11-30 12:00:00+00:00"
+  },
+  "XAUUSD:2026-11-30T17:30:00+00:00": {
+   "hit": "sl",
+   "price": 3623.966859889348,
+   "status": "posted",
+   "ts": "2026-11-30T17:30:00+00:00",
+   "when": "2026-11-30 21:00:00+00:00"
+  },
+  "XAUUSD:2026-12-01T01:00:00+00:00": {
+   "hit": "sl",
+   "price": 3622.6461168369206,
+   "status": "posted",
+   "ts": "2026-12-01T01:00:00+00:00",
+   "when": "2026-12-01 02:30:00+00:00"
+  },
+  "XAUUSD:2026-12-01T01:30:00+00:00": {
+   "hit": "sl",
+   "price": 3631.6056799199973,
+   "status": "posted",
+   "ts": "2026-12-01T01:30:00+00:00",
+   "when": "2026-12-01 03:30:00+00:00"
   }
  },
  "profile": "balanced",
- "ref_seq": 1223,
+ "ref_seq": 1231,
  "zones": []
 }
